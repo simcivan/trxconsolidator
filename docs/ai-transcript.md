@@ -142,3 +142,38 @@ Check that the repo is public if you're submitting it that way. I can't see its 
 ## User
 
 export the transcript to docs/ai-transcript.md
+
+## AI
+
+I've exported the session to a zip. I'm now converting it to readable markdown, with system reminders and large tool output stripped out.
+
+## AI
+
+The export includes local Windows paths with the user name in them. I'll redact those before committing.
+
+## AI
+
+I exported the session to `docs/ai-transcript.md`, committed it and pushed it to GitHub.
+
+- **Content:** it holds your prompts, my replies and the tool calls, in order, as readable markdown.
+- **Shortened:** the harness system reminders are removed, and long tool output and file contents are cut short. Where I wrote a file, the transcript lists its path and size, and the code itself is in the repo.
+- **Redacted:** I replaced your user name, home folder, workspace path and email address with placeholders.
+- **Not in the repo:** the app also saved the full raw export, 865 KB, as a zip in your Downloads folder. I left it out of the repo because it contains the unredacted system reminders. It's at `<path>` if the reviewers want everything.
+
+The repo is https://github.com/simcivan/trxconsolidator.
+
+## User
+
+I only want to the the prompts user has posted and answers returned by AI, that's what transcript should hold
+
+## AI
+
+`docs/ai-transcript.md` now holds only your prompts and the AI's text replies, in order. Tool calls, tool output, file contents and system messages are gone. I committed and pushed it to https://github.com/simcivan/trxconsolidator.
+
+- **Included:** your original task and checklist, and the follow-up messages "Pick a folder", your pasted git commands and the export request. The AI's progress notes and final summaries are in it too.
+- **Redacted:** your user name and email address are replaced with placeholders.
+- **Not included:** this latest exchange. The transcript comes from the export I made before this message, so it ends at your export request. If you want the last turns in it too, ask and I'll re-export and rebuild the file.
+
+## User
+
+re-export the transcript including the last turns
