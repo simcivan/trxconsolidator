@@ -1,8 +1,8 @@
 # AI transcript
 
-Prompts posted by the user and answers returned by the AI (Claude Code, model Claude Sonnet 5.5). Tool calls, tool output and system messages are omitted.
+Prompts posted by the user and answers returned by the AI (Claude Code, model Claude Sonnet 5.5). Tool calls, tool output and system messages are omitted. Timestamps are UTC.
 
-## User
+## User — 2026-12-10 09:39:08 UTC
 
 Task
  
@@ -47,27 +47,27 @@ Checklist
     - trade-offs
     - code verification
 
-## AI
+## AI — 2026-12-10 09:43:40 UTC
 
 Core library written (readers, mapper, aggregation, consolidator, writers). Next I'm writing the CLI and the sample data, then I'll compile.
 
-## AI
+## AI — 2026-12-10 09:45:36 UTC
 
 Two things to fix. The sample-config edit didn't apply, because the shell had already moved out of `samples`. And `HasOffset` is internal, so the tests can't see it.
 
-## AI
+## AI — 2026-12-10 09:45:54 UTC
 
 All 58 tests pass. Next, a quick load test on about 2 million rows, then the README and git init.
 
-## AI
+## AI — 2026-12-10 09:46:15 UTC
 
 Two million rows (about 120 MB across four files) took 7.7 s with the file-based dedup set. Now the README and git init.
 
-## AI
+## AI — 2026-12-10 09:46:45 UTC
 
 The README's sample output was written before I re-ran the fixed config, so I'm checking it against real output.
 
-## AI
+## AI — 2026-12-10 09:47:03 UTC
 
 The tool is built and committed to a local git repo, but it isn't public yet. Pushing it is your call, and I haven't pushed anything. All 58 unit tests pass, and the three sample providers produce a consolidated summary.
 
@@ -97,11 +97,11 @@ The README maps all of this to your checklist, with the trade-offs.
 
 The code is in `src/` and the tests are in `tests/`.
 
-## User
+## User — 2026-12-10 09:55:53 UTC
 
 Pick a folder
 
-## AI
+## AI — 2026-12-10 09:56:37 UTC
 
 I've moved this session to `E:\Repos\TrxConsolidator`, and the app will copy the project there when this turn ends. The copy includes the git history, so the two commits should carry over. I haven't checked that they did, and I haven't pushed anything.
 
@@ -117,7 +117,7 @@ git push -u origin main
 
 Before you submit, replace `docs/ai-transcript.md` with the exported session transcript. The file now is only a summary.
 
-## User
+## User — 2026-12-10 10:03:49 UTC
 
 ```
 git remote add origin https://github.com/simcivan/trxconsolidator.git
@@ -125,11 +125,11 @@ git branch -M main
 git push -u origin main
 ```
 
-## AI
+## AI — 2026-12-10 10:03:53 UTC
 
 The app didn't copy `.git`, so this folder isn't a repo yet. I'll initialise it, make one commit and push with your commands.
 
-## AI
+## AI — 2026-12-10 10:04:11 UTC
 
 The code is on GitHub at https://github.com/simcivan/trxconsolidator, on `main`, with 25 files.
 
@@ -139,19 +139,19 @@ Check that the repo is public if you're submitting it that way. I can't see its 
 
 `docs/ai-transcript.md` is still only a summary. Replace it with the exported session transcript before you submit.
 
-## User
+## User — 2026-12-10 10:05:53 UTC
 
 export the transcript to docs/ai-transcript.md
 
-## AI
+## AI — 2026-12-10 10:06:04 UTC
 
 I've exported the session to a zip. I'm now converting it to readable markdown, with system reminders and large tool output stripped out.
 
-## AI
+## AI — 2026-12-10 10:06:13 UTC
 
 The export includes local Windows paths with the user name in them. I'll redact those before committing.
 
-## AI
+## AI — 2026-12-10 10:06:38 UTC
 
 I exported the session to `docs/ai-transcript.md`, committed it and pushed it to GitHub.
 
@@ -162,11 +162,11 @@ I exported the session to `docs/ai-transcript.md`, committed it and pushed it to
 
 The repo is https://github.com/simcivan/trxconsolidator.
 
-## User
+## User — 2026-12-10 10:09:37 UTC
 
 I only want to the the prompts user has posted and answers returned by AI, that's what transcript should hold
 
-## AI
+## AI — 2026-12-10 10:09:57 UTC
 
 `docs/ai-transcript.md` now holds only your prompts and the AI's text replies, in order. Tool calls, tool output, file contents and system messages are gone. I committed and pushed it to https://github.com/simcivan/trxconsolidator.
 
@@ -174,6 +174,6 @@ I only want to the the prompts user has posted and answers returned by AI, that'
 - **Redacted:** your user name and email address are replaced with placeholders.
 - **Not included:** this latest exchange. The transcript comes from the export I made before this message, so it ends at your export request. If you want the last turns in it too, ask and I'll re-export and rebuild the file.
 
-## User
+## User — 2026-12-10 10:11:39 UTC
 
 re-export the transcript including the last turns
