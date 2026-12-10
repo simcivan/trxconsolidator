@@ -1,0 +1,32 @@
+{
+  // Reporting zone defines where a "month" starts and ends.
+  "reportingTimeZone": "Europe/Copenhagen",
+  "providers": [
+    {
+      "name": "AlphaPay",
+      "filePattern": "alphapay*.csv",
+      "columns": { "id": "txn_id", "date": "created_at", "amount": "amount", "currency": "ccy", "description": "memo", "type": "kind" },
+      "typeMap": { "charge": "Payment", "refund": "Refund", "fee": "Fee", "payout": "Payout" }
+    },
+    {
+      "name": "BetaBank",
+      "filePattern": "betabank*.csv",
+      "delimiter": ";",
+      "culture": "de-DE",
+      "timeZone": "Europe/Berlin",
+      "dateFormats": ["dd.MM.yyyy HH:mm"],
+      "absoluteAmounts": true,
+      "columns": { "id": "Referenz", "date": "Datum", "amount": "Betrag", "currency": "Waehrung", "description": "Verwendungszweck", "type": "Art" },
+      "typeMap": { "Zahlung": "Payment", "Erstattung": "Refund", "Gebühr": "Fee", "Auszahlung": "Payout" }
+    },
+    {
+      "name": "GammaPSP",
+      "filePattern": "gamma*.json",
+      "dateFormats": ["unix"],
+      "amountInMinorUnits": true,
+      "absoluteAmounts": true,
+      "columns": { "id": "id", "date": "created", "amount": "payload.amount_minor", "currency": "payload.currency", "description": "payload.note", "type": "type" },
+      "typeMap": { "sale": "Payment", "chargeback": "Refund", "processing_fee": "Fee", "transfer": "Payout" }
+    }
+  ]
+}

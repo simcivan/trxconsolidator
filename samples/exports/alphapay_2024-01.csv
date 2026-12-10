@@ -1,0 +1,12 @@
+txn_id,created_at,amount,ccy,memo,kind
+A-1001,2024-01-05T10:15:00Z,120.50,EUR,"Order #1, blue widget",charge
+A-1002,2024-01-31T23:30:00-05:00,80.00,EUR,Late order (is Feb 1 in UTC),charge
+A-1003,2024-01-12T09:00:00+01:00,-20.00,EUR,Refund for A-1001,refund
+A-1004,2024-01-12T09:00:00+01:00,-3.10,EUR,Processing fee,fee
+A-1001,2024-01-05T10:15:00Z,120.50,EUR,"Order #1, blue widget",charge
+A-1005,2024-01-20T11:00:00Z,abc,EUR,Bad amount,charge
+A-1006,not-a-date,10.00,EUR,Bad date,charge
+,2024-01-21T11:00:00Z,10.00,EUR,Missing id,charge
+A-1007,2024-01-22T08:00:00Z,45.00,USD,Mixed currency,charge
+A-1008,2024-01-22T08:00:00Z,"=HYPERLINK(""http://evil"")",EUR,Formula in amount,charge
+A-1009,2024-01-25T08:00:00Z,-100.00,EUR,Weekly payout,payout

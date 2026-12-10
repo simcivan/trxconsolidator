@@ -1,0 +1,7 @@
+[
+  { "id": "g_1", "created": 1706875200, "type": "sale", "payload": { "amount_minor": 15000, "currency": "USD", "note": "Pro plan" } },
+  { "id": "g_2", "created": 1707000000, "type": "processing_fee", "payload": { "amount_minor": 435, "currency": "USD", "note": "Fee" } },
+  { "id": "g_3", "created": 1709000000, "type": "chargeback", "payload": { "amount_minor": 2500, "currency": "USD", "note": "Dispute" } },
+  { "id": "g_4", "created": 1709100000, "type": "sale", "payload": { "amount_minor": 9900, "currency": "EUR", "note": "Annual" } },
+  { "id": "g_5", "created": "oops", "type": "sale", "payload": { "amount_minor": 100, "currency": "EUR" } }
+]
